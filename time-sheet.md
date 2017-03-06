@@ -1,1 +1,5 @@
-- 28/02/17 - began development
+- 28/02/17 - Tuesday: began development
+- 01/03/17 - Wednesday: Working
+- 02/03/17 - Thursday: Working
+- 03/03/17 - Friday: Working
+- 06/03/17 - Monday: Working
