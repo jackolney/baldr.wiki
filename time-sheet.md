@@ -1,5 +1,2 @@
-- 28/02/17 - Tuesday: began development
-- 01/03/17 - Wednesday: Working
-- 02/03/17 - Thursday: Working
-- 03/03/17 - Friday: Working
-- 06/03/17 - Monday: Working
+- Week commencing 27/02/17 = 38hrs 49mins
+- Week commencing 06/03/17 = 40hrs 38mins
